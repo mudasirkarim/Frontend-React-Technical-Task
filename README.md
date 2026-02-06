@@ -1,3 +1,41 @@
+# Tahwul: Digital Transformation Auditing System
+
+**Tahwul** is a high-fidelity React-based dashboard designed to track and enable digital transformation progress. Built with **TypeScript** and **Tailwind CSS**, it provides a streamlined interface for strategic planning, evidence collection, and performance monitoring.
+
+## 🚀 Key Features
+
+* **Project Timeline & Analytics**: Visual tracking of milestones from Kickoff to Cycle Conclusion, including a 12-month performance bar chart.
+* **Strategic Planning Overview**: Detailed breakdown of objectives, implementation requirements, and scopes with a clean, row-based UI.
+* **Evidence Management**: A robust document tracking table with status indicators such as "Approved" and "Pending Review".
+* **Collaboration Suite**: Integrated commenting system with user avatars and a real-time "Recent Activities" feed for team transparency.
+* **Responsive Layout**: Fully optimized for full-screen width with ultra-soft geometry (`rounded-[40px]`) and professional navy branding (`#1e2b44`).
+
+## 🛠️ Tech Stack
+
+* **Framework**: React 18+
+* **Language**: TypeScript (Strictly typed interfaces for props and data models)
+* **Styling**: Tailwind CSS
+* **Icons**: Lucide React
+* **Routing**: React Router v6
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/
+│   ├── Sidebar.tsx         # Fixed-width navigation menu
+│   ├── Header.tsx          # Search and User Profile area
+│   ├── StatCard.tsx        # Reusable metric cards
+│   ├── LeaderCard.tsx      # Specialized leader profile cards
+│   └── EvidenceView.tsx    # Document table and comment section
+├── pages/
+│   ├── Dashboard.tsx       # 12-Month Performance & Timeline
+│   └── StrategicPlanning.tsx # Tabbed view (Overview/Evidence)
+└── types/
+    └── index.ts            # Centralized TypeScript interfaces
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
