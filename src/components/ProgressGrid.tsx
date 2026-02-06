@@ -100,6 +100,130 @@ const dashboardData: PerspectiveData[] = [
 			},
 		],
 	},
+	{
+		title: "Organization And Culture",
+		percentage: 70.83,
+		subCategories: [
+			{
+				name: "Digital Culture And Environment",
+				items: [
+					{ id: 1, status: "completed" as const },
+					{ id: 2, status: "in-progress" as const },
+					{ id: 3, status: "completed" as const },
+				],
+			},
+			{
+				name: "Leadership Development",
+				items: [
+					{ id: 1, status: "completed" as const },
+					{ id: 2, status: "completed" as const },
+					{ id: 3, status: "completed" as const },
+					{ id: 4, status: "completed" as const },
+				],
+			},
+			{
+				name: "Skills & Capacity Building",
+				items: [
+					{ id: 1, status: "in-progress" as const },
+					{ id: 2, status: "in-progress" as const },
+					{ id: 3, status: "in-progress" as const },
+				],
+			},
+		],
+	},
+	{
+		title: "Organization And Culture",
+		percentage: 70.83,
+		subCategories: [
+			{
+				name: "Digital Culture And Environment",
+				items: [
+					{ id: 1, status: "completed" as const },
+					{ id: 2, status: "in-progress" as const },
+					{ id: 3, status: "completed" as const },
+				],
+			},
+			{
+				name: "Leadership Development",
+				items: [
+					{ id: 1, status: "completed" as const },
+					{ id: 2, status: "completed" as const },
+					{ id: 3, status: "completed" as const },
+					{ id: 4, status: "completed" as const },
+				],
+			},
+			{
+				name: "Skills & Capacity Building",
+				items: [
+					{ id: 1, status: "in-progress" as const },
+					{ id: 2, status: "in-progress" as const },
+					{ id: 3, status: "in-progress" as const },
+				],
+			},
+		],
+	},
+	{
+		title: "Organization And Culture",
+		percentage: 70.83,
+		subCategories: [
+			{
+				name: "Digital Culture And Environment",
+				items: [
+					{ id: 1, status: "completed" as const },
+					{ id: 2, status: "in-progress" as const },
+					{ id: 3, status: "completed" as const },
+				],
+			},
+			{
+				name: "Leadership Development",
+				items: [
+					{ id: 1, status: "completed" as const },
+					{ id: 2, status: "completed" as const },
+					{ id: 3, status: "completed" as const },
+					{ id: 4, status: "completed" as const },
+				],
+			},
+			{
+				name: "Skills & Capacity Building",
+				items: [
+					{ id: 1, status: "in-progress" as const },
+					{ id: 2, status: "in-progress" as const },
+					{ id: 3, status: "in-progress" as const },
+				],
+			},
+		],
+	},
+	{
+		title: "Organization And Culture",
+		percentage: 70.83,
+		subCategories: [
+			{
+				name: "Digital Culture And Environment",
+				items: [
+					{ id: 1, status: "completed" as const },
+					{ id: 2, status: "in-progress" as const },
+					{ id: 3, status: "completed" as const },
+				],
+			},
+			{
+				name: "Leadership Development",
+				items: [
+					{ id: 1, status: "completed" as const },
+					{ id: 2, status: "completed" as const },
+					{ id: 3, status: "completed" as const },
+					{ id: 4, status: "completed" as const },
+				],
+			},
+			{
+				name: "Skills & Capacity Building",
+				items: [
+					{ id: 1, status: "in-progress" as const },
+					{ id: 2, status: "in-progress" as const },
+					{ id: 3, status: "in-progress" as const },
+				],
+			},
+		],
+	},
 	// Continue this pattern for all 10 columns shown in the image
 ];
 
